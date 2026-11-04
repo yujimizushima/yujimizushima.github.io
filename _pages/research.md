@@ -67,7 +67,7 @@ h2.section-heading {
   <div class="pub-body">
     <span class="self-author">Mizushima, Y.</span>, Kaimal, A., &amp; Yu, H.
     <span class="pub-venue">
-          <span class="pub-venue">Under Review.</span>
+      Revise and Resubmit, <i>JAMA Internal Medicine</i> ·
             <strong><i>Job Market Paper</i></strong> ·
       <a href="https://drive.google.com/file/d/17FiY7l_VUAk2P8eWRbikgL_ZDMiqtO8e/view?usp=sharing">Article</a> 
     </span>
